@@ -3,6 +3,13 @@ Cloud Dataproc is a fast, easy-to-use, fully-managed cloud service for running A
 # Creating a Cluster
 A cluster can be easily created via command-line:
 ```
-gcloud dataproc clusters create foo --initialization-actions   gs://dataproc-initialization-actions/conda/bootstrap-conda.sh,gs://dataproc-initialization-actions/conda/install-conda-env.sh,gs://armin-bucket/install_cvxopt.sh
+gcloud dataproc clusters create <clsuter-name> --initialization-actions   gs://dataproc-initialization-actions/conda/bootstrap-conda.sh,gs://dataproc-initialization-actions/conda/install-conda-env.sh,gs://<your-bucket>/install_cvxopt.sh
 ```
-    
+Here, I pass some initialization scripts to install cvxopt and numpy packages on the cluster. `bootstrap-conda.sh` and `install-conda-env.sh` install conda and `install_cvxopt.sh` which is:
+```bash
+#!/bin/bash
+
+sudo /opt/conda/bin/conda  install -c conda-forge cvxopt
+sudo /opt/conda/bin/conda  install -c anaconda numpy
+```
+installs the packages via conda. 
