@@ -10,3 +10,4 @@ Google Cloud Platform ([GCP](https://cloud.google.com/)), offered by Google, is 
 * [Creating a Virtual Machine](#vm)
 * [Dataproc](#dataproc)
 
+
