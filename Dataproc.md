@@ -13,3 +13,8 @@ sudo /opt/conda/bin/conda  install -c conda-forge cvxopt
 sudo /opt/conda/bin/conda  install -c anaconda numpy
 ```
 installs the packages via conda. 
+# Deleting a Cluster
+A cluster can be delted both from GUI and command line. To delete a cluster, on command line type:
+```
+gcloud dataproc clusters delete  <cluster-name>
+```
