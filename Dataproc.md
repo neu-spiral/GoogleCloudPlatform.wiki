@@ -14,7 +14,7 @@ sudo /opt/conda/bin/conda  install -c anaconda numpy
 ```
 installs the packages via conda. 
 
-Also, the workers and master machine types are set to n1-standard-1, which has 1 CPU and 15 GB of RAM. For information about machine types and their pricing, please refer to [here](https://cloud.google.com/dataproc/pricing). 
+Also, the workers and master machine types are set to n1-standard-1, which has 1 CPU and 3.75 GB of RAM. For information about machine types and their pricing, please refer to [here](https://cloud.google.com/dataproc/pricing). 
 # Deleting a Cluster
 A cluster can be delted both from GUI and command line. To delete a cluster, on command line type:
 ```
