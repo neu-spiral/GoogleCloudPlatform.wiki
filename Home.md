@@ -8,7 +8,7 @@ Google Cloud Platform ([GCP](https://cloud.google.com/)), offered by Google, is 
 ## Main Topics 
 * [Creating a Bucket](https://github.com/neu-spiral/Google_Cloud_Platform-/wiki/creating-a-bucket#creating-a-bucket)
 * [Creating a Virtual Machine](#vm)
-* [Mounting Cloud Storage Buckets]
+* [Mounting Cloud Storage Buckets](Mounting-Cloud-Storage-Buckets#cloud-storage-fuse)
 * [Dataproc](Dataproc#dataproc)
 
 
