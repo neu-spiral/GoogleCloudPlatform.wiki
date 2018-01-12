@@ -3,7 +3,7 @@ Cloud Dataproc is a fast, easy-to-use, fully-managed cloud service for running A
 # Creating a Cluster
 A cluster can be easily created via command-line:
 ```
-gcloud dataproc clusters create <clsuter-name> --initialization-actions   gs://dataproc-initialization-actions/conda/bootstrap-conda.sh,gs://dataproc-initialization-actions/conda/install-conda-env.sh,gs://<your-bucket>/install_cvxopt.sh  --metadata=MINICONDA_VARIANT=2
+gcloud dataproc clusters create <clsuter-name> --num-workers=2 --worker-machine-type n1-standard-1 --master-machine-type n1-standard-1 --initialization-actions   gs://dataproc-initialization-actions/conda/bootstrap-conda.sh,gs://dataproc-initialization-actions/conda/install-conda-env.sh,gs://<your-bucket>/install_cvxopt.sh  --metadata=MINICONDA_VARIANT=2
 ```
 Here, I pass some initialization scripts to install cvxopt and numpy packages on the cluster. `bootstrap-conda.sh` and `install-conda-env.sh` install conda and `install_cvxopt.sh` which is:
 ```bash
@@ -13,6 +13,8 @@ sudo /opt/conda/bin/conda  install -c conda-forge cvxopt
 sudo /opt/conda/bin/conda  install -c anaconda numpy
 ```
 installs the packages via conda. 
+
+Also, the workers and master machine types are set to n1-standard-1, which has 4 CPUs and 15 GB of RAM. For information about machine types and their pricing, please refer to [here](https://cloud.google.com/dataproc/pricing). 
 # Deleting a Cluster
 A cluster can be delted both from GUI and command line. To delete a cluster, on command line type:
 ```
