@@ -40,7 +40,7 @@ f = open('/home/<USER NAME>/myjob.log','w')
 f.write("BlahBlahBlah")
 f.close()
 ```
-_Note that you should first log in to the master node so that it creates the home directory!_. Finally, you need to transfer the desired fles from master node to buckets, which can be done via `gsutil`. _Note that this command does not work with the insalled python!_ You should the follwing:
+__Note that you should first log in to the master node so that it creates the home directory!__. Finally, you need to transfer the desired fles from master node to buckets, which can be done via `gsutil`. __Note that this command does not work with the installed python!__ You should the follwing:
 ```
 env CLOUDSDK_PYTHON=/usr/bin/python gsutil cp /home/<USER NAME>/myjob.log  gs://<bucket name>/path/to/logfile
 ```
