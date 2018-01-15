@@ -26,7 +26,24 @@ Got to the directory, where your code exists, run the code vi command line:
 ```
 gcloud dataproc jobs submit pyspark <main-code>.py  --cluster=<your cluster> --py-files "helper-file1.py,helper-file2.py,helper-file3.py" -- <job args>
 ``` 
+## Running a pyspark job from Maser:
+Connect to the master node:
+```
+gcloud compute ssh <cluster name>-m
+```
+Then, you can run jobs via `spark-submit`. 
 
+*This paragraph needs further research!* 
+There are two ways to write output. First, is writing an RDD to buckets, it can be done via `RDD.saveAsTextFile("gs://<bucket name>/path/to/RDD")`. The second way is writing a file, which is not distributed, e.g., log files. It can be saved on the master node. For example:
+```python
+f = open('/home/<USER NAME>/myjob.log','w')
+f.write("BlahBlahBlah")
+f.close()
+```
+_Note that you should first log in to the master node so that it creates the home directory!_. Finally, you need to transfer the desired fles from master node to buckets, which can be done via `gsutil`. _Note that this command does not work with the insalled python!_ You should the follwing:
+```
+env CLOUDSDK_PYTHON=/usr/bin/python gsutil cp /home/<USER NAME>/myjob.log  gs://<bucket name>/path/to/logfile
+```
 # Deleting a Cluster
 A cluster can be deleted both from GUI and command line. To delete a cluster, on command line type:
 ```
