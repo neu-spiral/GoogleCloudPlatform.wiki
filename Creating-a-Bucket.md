@@ -5,4 +5,4 @@ A bucket can be simply created or deleted via the web GUI on the Storage tab. Ho
 ```
 pip install --upgrade google-cloud-storage
 ```
-* The second step is providing authentication. Go to 
+* The second step is providing authentication. Simply follow the instructions in the Setting up authentication [here] (https://cloud.google.com/storage/docs/reference/libraries#client-libraries-install-python). 
