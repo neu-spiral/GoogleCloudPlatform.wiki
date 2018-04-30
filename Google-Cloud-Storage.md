@@ -59,7 +59,7 @@ def download_blob(bucket_name, source_blob_name, destination_file_name):
         source_blob_name,
         destination_file_name))
 ```
-# Deleting an Objects
+# Deleting an Object
 To deleta a blob use this function:
 ```python
 def delete_blob(bucket_name, blob_name):
@@ -73,4 +73,4 @@ def delete_blob(bucket_name, blob_name):
     print('Blob {} deleted.'.format(blob_name))
 ```
 # Others
-Besides the commonly used functions, listed above, for a more complete a list of functions see [here](https://cloud.google.com/storage/docs/how-to).
+Besides the commonly used functions, listed above, for a more complete list of functions see [here](https://cloud.google.com/storage/docs/how-to).
