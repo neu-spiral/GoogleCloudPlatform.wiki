@@ -44,7 +44,7 @@ def upload_blob(bucket_name, source_file_name, destination_blob_name):
         source_file_name,
         destination_blob_name))
 ```
-# Downloading an object
+# Downloading an Object
 Use the follwing Python function to download obejcts from a desired bucket:
 ```python 
 def download_blob(bucket_name, source_blob_name, destination_file_name):
@@ -59,7 +59,7 @@ def download_blob(bucket_name, source_blob_name, destination_file_name):
         source_blob_name,
         destination_file_name))
 ```
-# Deleting objects
+# Deleting an Objects
 To deleta a blob use this function:
 ```python
 def delete_blob(bucket_name, blob_name):
