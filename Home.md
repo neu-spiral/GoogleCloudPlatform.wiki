@@ -6,7 +6,9 @@ This is a guide for creating virtual machines (VM) and running jobs on Google Cl
 ## Overview 
 Google Cloud Platform ([GCP](https://cloud.google.com/)), offered by Google, is a suite of cloud computing services that runs on the same infrastructure that Google uses internally for its end-user products, such as Google Search and YouTube.
 ## Main Topics 
-* [Googel Cloud Buckets](Bucket#bucket)
+* [Googel Cloud Storage](Google Cloud Storage (Buckets)
+#google-cloud-storage-(buckets)
+)
 * [Creating a Virtual Machine](#vm)
 * [Mounting Cloud Storage Buckets](Mounting-Cloud-Storage-Buckets#cloud-storage-fuse)
 * [Dataproc](Dataproc#dataproc)
