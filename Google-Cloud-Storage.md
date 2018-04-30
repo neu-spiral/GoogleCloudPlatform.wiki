@@ -72,3 +72,5 @@ def delete_blob(bucket_name, blob_name):
 
     print('Blob {} deleted.'.format(blob_name))
 ```
+# Others
+Besides the commonly used functions, listed above, for a more complete a list of functions see [here](https://cloud.google.com/storage/docs/how-to).
