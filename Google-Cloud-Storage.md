@@ -1,5 +1,5 @@
 # Google Cloud Storage 
-* [Buckets](#buckets)
+* [Buckets](#creating-a-bucket)
 * [Mounting](#https://github.com/neu-spiral/Google_Cloud_Platform/wiki/mounting-cloud-storage-buckets )
 * [Code Repositories](#code-repositories)
 * [Additional Links](#additional-links)
