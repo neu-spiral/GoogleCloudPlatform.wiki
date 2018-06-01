@@ -14,4 +14,4 @@ Google Cloud Platform ([GCP](https://cloud.google.com/)), offered by Google, is 
 * [Dataproc](Dataproc#dataproc)
 * [Creating a Virtual Machine](#vm)
 * [Mounting Cloud Storage Buckets](Mounting-Cloud-Storage-Buckets#cloud-storage-fuse)
-
+* [Troubleshooting / FAQ]
