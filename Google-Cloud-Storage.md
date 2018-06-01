@@ -1,5 +1,5 @@
 # Google Cloud Storage 
-
+* [Mounting](#https://github.com/neu-spiral/Google_Cloud_Platform/wiki/Mounting-Cloud-Storage-Buckets )
 # Creating a Bucket 
 A bucket can be simply created or deleted via the web GUI on the Storage tab. However, here we discuss how to interact with the cloud storage using Python code, which is more nuanced and also desired. We use the client library Google Cloud Storage API. 
 
