@@ -10,7 +10,7 @@ Google Cloud Platform ([GCP](https://cloud.google.com/)), offered by Google, is 
 ## Main Topics 
 * [Getting Started](getting-started)
 * [Compute Engine](compute-engine)
-* [Google Cloud Storage](Google-Cloud-Storage#google-cloud-storage)
+* [Storage](Google-Cloud-Storage#google-cloud-storage)
 * [Dataproc](Dataproc#dataproc)
 * [Creating a Virtual Machine](#vm)
 * [Troubleshooting / FAQ](troubleshooting-faq)
