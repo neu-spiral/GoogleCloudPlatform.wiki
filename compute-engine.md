@@ -1,7 +1,0 @@
-* [Creating a Virtual Machine](#create-vm)
-  * [Using the web interface](#create-vm-web)
-  * [Using the command line interface](#create-vm-cli)
-  * [Using the Python wrapper](#create-vm-py)
-* [Quotas](#quotas)
-* [Disk Images](#disk-images)
-* [Additional Links](#links)
