@@ -22,6 +22,7 @@ Once you have your account set up, the fastest way to get started is to use the 
 In order to create a project, click on the projects dropdown to the left of the search bar on the main console page and click "New Project" in the upper right corner. Name the project whatever you want - this tutorial will call it TestProject.
 
 ### Creating a Bucket
+Buckets are the main place that data is stored on GCP (though there are alternatives, such as the [DataStore](https://cloud.google.com/appengine/docs/standard/java/datastore/) for NoSQL document databases). Creating a bucket is very simple. In the hamburger menu in the top left corner of the console, choose "Cloud Storage" then "Browser" and click "Create Bucket". More on GCP buckets on this [documentation.](https://cloud.google.com/storage/docs/json_api/v1/buckets)
 
 ### Starting a VM
 Now that you have an account and a project, it is time to provision a machine. First, Compute Engine must be activated for billing. Do this by clicking the hamburger menu in the top left corner of the console and choose Compute Engine.
