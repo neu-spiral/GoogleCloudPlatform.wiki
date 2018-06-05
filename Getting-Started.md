@@ -12,16 +12,22 @@ This page is intended to walk you through getting started with Google Cloud Plat
 
 Throughout the tutorial, there will be links to pages both within this wiki and in Google's documentation to more in-depth discussions about the many ways of completing all of these tasks. 
 
-## Creating an Account
+### Creating an Account
 In order to do _anything_ with GCP, you must first create an account. If you have already done this, great! If not, you can create an account (with some free credits as of 6/5/2018) here: [https://cloud.google.com/](https://cloud.google.com/)
 
-## Navigating the Web Interface
+### Navigating the Web Interface
 Once you have your account set up, the fastest way to get started is to use the web interface, called the "Google Cloud Console". The main page is [console.cloud.google.com](console.cloud.google.com). For this tutorial, we will learn how to provision and ssh into a virtual machine from the web interface.
 
-## Creating a Project
+### Creating a Project
 In order to create a project, click on the projects dropdown to the left of the search bar on the main console page and click "New Project" in the upper right corner. Name the project whatever you want - this tutorial will call it TestProject.
 
-## Starting a Virtual Machine
+### Creating a Bucket
+
+### Starting a VM
 Now that you have an account and a project, it is time to provision a machine. First, Compute Engine must be activated for billing. Do this by clicking the hamburger menu in the top left corner of the console and choose Compute Engine.
 
-## Billing Information
+### Logging in to a VM
+
+### Moving Data to a VM
+
+### Billing Information
