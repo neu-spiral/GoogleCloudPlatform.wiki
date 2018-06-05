@@ -10,11 +10,16 @@
 ## Using the web interface
 https://cloud.google.com/compute/docs/quickstart-linux
 ## Using the command line interface
+https://cloud.google.com/compute/docs/instances/create-start-instance
 ## Using the Python wrapper
+https://cloud.google.com/compute/docs/instances/create-start-instance
 
 # Quotas
 https://cloud.google.com/compute/quotas
 
 # Disk Images
+A table of the default disk images can be found here: https://cloud.google.com/compute/docs/images
+
+Custom images can either be [imported](https://cloud.google.com/compute/docs/images/import-existing-image) or [created](https://cloud.google.com/compute/docs/images/create-delete-deprecate-private-images).
 
 # Additional Links
