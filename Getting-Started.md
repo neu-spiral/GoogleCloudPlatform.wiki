@@ -15,7 +15,7 @@ Throughout the tutorial, there will be links to pages both within this wiki and 
 # Creating an Account
 In order to do _anything_ with GCP, you must first create an account. If you have already done this, great! If not, you can create an account (with some free credits) here: [https://cloud.google.com/]()
 
-After you've created an account, you need to install the GCP SDK package, which will grant you access to the `gcloud` command. See here for instructions. After installation, run 
+After you've created an account, you need to install the GCP SDK package, which will grant you access to the `gcloud` command. See [here](https://cloud.google.com/sdk/downloads) for instructions. After installation, run 
 
 ```
 $ gcloud init
