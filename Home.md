@@ -14,3 +14,10 @@ Google Cloud Platform ([GCP](https://cloud.google.com/)), offered by Google, is 
 * [Storage](Google-Cloud-Storage#google-cloud-storage)
 * [Dataproc](Dataproc#dataproc)
 * [Troubleshooting / FAQ](Troubleshooting-and-FAQ)
+
+
+Some things to note about this wiki...
+* Running instances on GCP costs money. <b>Be aware of what you are doing and whether you want to pay for it.</b>
+* Our initial coverage is limited to the Compute Engine and DataProc, specifically how to use them to run computationally intensive experiments. GCP has many other features. We do not discuss them.
+* We are academics using GCP for research. We probably do not use best practices relative to industry standards all (most) of the time, nor are we necessarily aware of them. If this does not describe your use case, perhaps this wiki is not for you.
+* Google does not prioritize maintenance of the web Console interface. Things may change or break with little notice.
