@@ -1,5 +1,6 @@
 # Google Cloud Platform 
-Welcome to the Google_Cloud_Platform- wiki!
+Welcome to the Google Cloud Platform for Research wiki!
+
 This is a guide for creating virtual machines (VM) and running jobs on Google Cloud Platform. 
 * [Overview](https://github.com/neu-spiral/Google_Cloud_Platform-/wiki#overview)
 * [Main Topics](#main-topics )
