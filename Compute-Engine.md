@@ -7,12 +7,8 @@
 * [Additional Links](#additional-links)
 
 # Creating a Virtual Machine
-## Using the web interface
-https://cloud.google.com/compute/docs/quickstart-linux
-## Using the command line interface
-https://cloud.google.com/compute/docs/instances/create-start-instance
-## Using the Python wrapper
-https://cloud.google.com/compute/docs/instances/create-start-instance
+A virtual machine (or "instance") is the main compute node provided by Compute Engine. The user is able to choose the compute capabilities of the instance (CPU/TPU cores, RAM, etc). When creating instances, be aware of quotas (see below).
+Create an instance using the [web interface](https://cloud.google.com/compute/docs/quickstart-linux), the [command line interface](https://cloud.google.com/compute/docs/instances/create-start-instance), or using the [python bindings](https://cloud.google.com/compute/docs/instances/create-start-instance).
 
 # Quotas
 Compute Engine has restrictions for the amount of resources an account may use at any given time. For example, a user can only use a certain number of CPU cores at any given time. Therefore, one must be aware of quotas whenever one creates a new Compute Engine instance. For more on quotas, including how to ask for expansions, visit [this link](https://cloud.google.com/compute/quotas).
