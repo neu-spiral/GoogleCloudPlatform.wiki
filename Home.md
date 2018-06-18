@@ -12,7 +12,7 @@ Some things to note about this wiki...
 * Google does not prioritize maintenance of the web Console interface. Things may change or break with little notice.
 
 ## Overview 
-Google Cloud Platform ([GCP](https://cloud.google.com/)), offered by Google, is a suite of cloud computing services that runs on the same infrastructure that Google uses internally for its end-user products, such as Google Search and YouTube.
+Google Cloud Platform ([GCP](https://cloud.google.com/)), offered by Google, is a suite of cloud computing services that runs on the same infrastructure that Google uses internally for its end-user products, such as Google Search and YouTube. Some services that are of interest to researchers are Compute Engine, which provides on-demand virtual machines with different compute capabilities, and DataProc, which provides machines optimized for usage of Apache Spark and other distributed services.
 
 ## Main Topics 
 * [Getting Started](getting-started)
