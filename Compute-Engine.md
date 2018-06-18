@@ -15,7 +15,7 @@ https://cloud.google.com/compute/docs/instances/create-start-instance
 https://cloud.google.com/compute/docs/instances/create-start-instance
 
 # Quotas
-Compute Engine has restrictions for the amount of resources an account may use at any given time. For more on quotas, including how to ask for expansions, visit [this link](https://cloud.google.com/compute/quotas).
+Compute Engine has restrictions for the amount of resources an account may use at any given time. For example, a user can only use a certain number of CPU cores at any given time. Therefore, one must be aware of quotas whenever one creates a new Compute Engine instance. For more on quotas, including how to ask for expansions, visit [this link](https://cloud.google.com/compute/quotas).
 
 # Disk Images
 A table of the default disk images can be found here: https://cloud.google.com/compute/docs/images
