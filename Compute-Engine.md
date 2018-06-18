@@ -16,8 +16,6 @@ Compute Engine has restrictions for the amount of resources an account may use a
 # Disk Images
 A disk image is a file that can be loaded into memory to simulate a virtual hard disk drive. Images are a versatile way of storing disk stage and sharing it across Compute Engine instances. A common use case is to manually create an instance with a fresh drive, install any utilities and software one might need, and then save the disk image. In the future, one may create any number of Compute Engine instances that use a copy of the same image. In this way, we don't need to install the same software every time we create a new instance.
 
-A table of the default disk images can be found here: https://cloud.google.com/compute/docs/images
-
-Custom images can either be [imported](https://cloud.google.com/compute/docs/images/import-existing-image) or [created](https://cloud.google.com/compute/docs/images/create-delete-deprecate-private-images).
+A table of the default disk images can be found [here](https://cloud.google.com/compute/docs/images). Custom images can either be [imported](https://cloud.google.com/compute/docs/images/import-existing-image) or [created](https://cloud.google.com/compute/docs/images/create-delete-deprecate-private-images).
 
 # Additional Links
