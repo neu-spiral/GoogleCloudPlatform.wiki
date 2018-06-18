@@ -18,6 +18,8 @@ https://cloud.google.com/compute/docs/instances/create-start-instance
 Compute Engine has restrictions for the amount of resources an account may use at any given time. For example, a user can only use a certain number of CPU cores at any given time. Therefore, one must be aware of quotas whenever one creates a new Compute Engine instance. For more on quotas, including how to ask for expansions, visit [this link](https://cloud.google.com/compute/quotas).
 
 # Disk Images
+A disk image is a file that can be loaded into memory to simulate a virtual hard disk drive. Images are a versatile way of storing disk stage and sharing it across Compute Engine instances. A common use case is to manually create an instance with a fresh drive, install any utilities and software one might need, and then save the disk image. In the future, one may create any number of Compute Engine instances that use a copy of the same image. In this way, we don't need to install the same software every time we create a new instance.
+
 A table of the default disk images can be found here: https://cloud.google.com/compute/docs/images
 
 Custom images can either be [imported](https://cloud.google.com/compute/docs/images/import-existing-image) or [created](https://cloud.google.com/compute/docs/images/create-delete-deprecate-private-images).
