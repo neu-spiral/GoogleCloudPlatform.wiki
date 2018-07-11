@@ -1,1 +1,2 @@
 # Spark Configuration 
+Spark configuration determines the environment, e.g., the master, executor memory, etc, that the Spark Context runs in. For a quick introduction and a list of properties that can be set via ```spark-submit``` refer to [here] (https://spark.apache.org/docs/latest/configuration.html)  
