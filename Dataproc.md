@@ -3,6 +3,7 @@ Cloud Dataproc is a fast, easy-to-use, fully-managed cloud service for running A
 * [Creating a Cluster](Dataproc#creating-a-cluster)
 * [Running a pyspark Job](Dataproc#running-a-pyspark-job)
 * [Deleting a Cluster](Dataproc#deleting-a-cluster)
+* [Spark Configuration](Tips-for-Resource-Tuning-in-Spark-for-GCP)
 
 # Creating a Cluster
 A cluster can be easily created via command-line (do not copy and paste!):
