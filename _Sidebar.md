@@ -1,5 +1,4 @@
-## [Home](home)
-## Main Topics
+## [Main Page](home)
 
 * [Getting Started](getting-started)
 * [Compute Engine](compute-engine)
