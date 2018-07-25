@@ -1,1 +1,1 @@
-**Acknowledgement**: Research conducted the maintainers of this wiki is generously supported by the National Science Foundation via grants IIS-1741197 (at Northeastern University) and IIS1741129 (at Boston College).
+**Acknowledgement**: Research conducted the maintainers of this wiki is generously supported by the National Science Foundation via grants [IIS-1741197](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1741197) (at Northeastern University) and [IIS-1741129](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1741129) (at Boston College).
